@@ -47,6 +47,15 @@ class Settings(BaseSettings):
     NEWS_API_KEY: str = ""
     NEWS_API_BASE_URL: str = "https://newsapi.org/v2"
 
+    # Finnhub API (for real-time market data)
+    FINNHUB_API_KEY: str = ""
+    FINNHUB_WS_URL: str = "wss://ws.finnhub.io"
+
+    # Market Stream Settings
+    MARKET_STREAM_RECONNECT_DELAY: int = 5  # seconds
+    MARKET_STREAM_HEARTBEAT_INTERVAL: int = 30  # seconds
+    MARKET_STREAM_USE_MOCK: bool = True  # Use mock data if no API key
+
     class Config:
         env_file = ".env"
         case_sensitive = True

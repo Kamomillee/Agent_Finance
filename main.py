@@ -8,6 +8,7 @@ from core.config import get_settings
 from core.database import init_db
 from core.redis import get_redis, close_redis
 from api.v1.router import api_router
+from services.market_stream import start_market_stream, stop_market_stream
 
 # Configure logging
 logging.basicConfig(
@@ -33,9 +34,16 @@ async def lifespan(app: FastAPI):
     await get_redis()
     logger.info("Redis connection established")
 
+    # Start market stream (in background)
+    await start_market_stream()
+    logger.info("Market stream started")
+
     yield
 
     # Shutdown
+    await stop_market_stream()
+    logger.info("Market stream stopped")
+
     await close_redis()
     logger.info("Redis connection closed")
     logger.info("Application shutdown complete")

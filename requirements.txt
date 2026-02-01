@@ -18,5 +18,9 @@ pydantic-settings>=2.1.0,<3.0.0
 # HTTP client (for fetching news from external APIs)
 httpx>=0.26.0,<1.0.0
 
+# Financial data
+yfinance>=0.2.36,<1.0.0
+pandas>=2.1.0,<3.0.0
+
 # Utilities
 python-dotenv>=1.0.0,<2.0.0

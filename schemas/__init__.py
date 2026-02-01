@@ -10,8 +10,22 @@ from schemas.news import (
     NewsCategoryCreate,
     NewsCategoryResponse,
 )
+from schemas.historical_prices import (
+    HistoricalPriceBase,
+    HistoricalPriceCreate,
+    HistoricalPriceResponse,
+    HistoricalPriceList,
+    TrackedTickerBase,
+    TrackedTickerCreate,
+    TrackedTickerResponse,
+    MarketContextResponse,
+    BackfillRequest,
+    BackfillResponse,
+    DailyUpdateResponse,
+)
 
 __all__ = [
+    # News schemas
     "NewsBase",
     "NewsCreate",
     "NewsUpdate",
@@ -22,4 +36,16 @@ __all__ = [
     "NewsCategoryBase",
     "NewsCategoryCreate",
     "NewsCategoryResponse",
+    # Historical price schemas
+    "HistoricalPriceBase",
+    "HistoricalPriceCreate",
+    "HistoricalPriceResponse",
+    "HistoricalPriceList",
+    "TrackedTickerBase",
+    "TrackedTickerCreate",
+    "TrackedTickerResponse",
+    "MarketContextResponse",
+    "BackfillRequest",
+    "BackfillResponse",
+    "DailyUpdateResponse",
 ]

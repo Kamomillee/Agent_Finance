@@ -1,0 +1,22 @@
+# FastAPI and web server
+fastapi>=0.109.0,<1.0.0
+uvicorn[standard]>=0.27.0,<1.0.0
+python-multipart>=0.0.6,<1.0.0
+
+# Database
+sqlalchemy[asyncio]>=2.0.25,<3.0.0
+asyncpg>=0.29.0,<1.0.0
+alembic>=1.13.0,<2.0.0
+
+# Redis
+redis>=5.0.0,<6.0.0
+
+# Pydantic
+pydantic>=2.5.0,<3.0.0
+pydantic-settings>=2.1.0,<3.0.0
+
+# HTTP client (for fetching news from external APIs)
+httpx>=0.26.0,<1.0.0
+
+# Utilities
+python-dotenv>=1.0.0,<2.0.0

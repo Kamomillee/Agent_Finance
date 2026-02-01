@@ -47,6 +47,10 @@ class Settings(BaseSettings):
     NEWS_API_KEY: str = ""
     NEWS_API_BASE_URL: str = "https://newsapi.org/v2"
 
+    # Finnhub API (for ticker search and market data)
+    FINNHUB_API_KEY: str = ""
+    FINNHUB_BASE_URL: str = "https://finnhub.io/api/v1"
+
     class Config:
         env_file = ".env"
         case_sensitive = True

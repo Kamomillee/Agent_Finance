@@ -1,0 +1,407 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-02-01",
+  "description": "Mapping des 50 plus grandes capitalisations mondiales avec mots-clés pour la résolution automatique des tickers",
+  "tickers": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Apple", "iPhone", "iPad", "MacBook", "iOS", "Cupertino", "Tim Cook", "géant de Cupertino", "App Store", "Apple Watch", "AirPods", "iMac", "Mac", "Vision Pro", "Apple Intelligence"]
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Microsoft", "Windows", "Azure", "Office", "Xbox", "Satya Nadella", "Redmond", "LinkedIn", "GitHub", "Teams", "Copilot", "Bing", "Surface"]
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Google", "Alphabet", "YouTube", "Android", "Chrome", "Gmail", "Sundar Pichai", "Mountain View", "Waymo", "DeepMind", "Gemini", "Google Cloud", "Pixel"]
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc.",
+      "sector": "Consumer Discretionary",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Amazon", "AWS", "Prime", "Alexa", "Jeff Bezos", "Andy Jassy", "Seattle", "Whole Foods", "Kindle", "Echo", "Amazon Web Services", "e-commerce géant"]
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["NVIDIA", "Nvidia", "GeForce", "RTX", "CUDA", "Jensen Huang", "GPU", "carte graphique", "H100", "A100", "Blackwell", "intelligence artificielle puce"]
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms Inc.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Meta", "Facebook", "Instagram", "WhatsApp", "Mark Zuckerberg", "Zuckerberg", "Menlo Park", "métavers", "Oculus", "Quest", "Threads", "Llama"]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc.",
+      "sector": "Consumer Discretionary",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Tesla", "Elon Musk", "Model S", "Model 3", "Model X", "Model Y", "Cybertruck", "Autopilot", "Gigafactory", "Fremont", "véhicule électrique", "EV", "Powerwall", "FSD"]
+    },
+    {
+      "ticker": "BRK.B",
+      "name": "Berkshire Hathaway Inc.",
+      "sector": "Financials",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Berkshire Hathaway", "Warren Buffett", "Buffett", "Charlie Munger", "Omaha", "oracle d'Omaha", "Geico"]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Broadcom", "Hock Tan", "semi-conducteur", "VMware", "puces réseau"]
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "sector": "Financials",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["JPMorgan", "JP Morgan", "Chase", "Jamie Dimon", "banque américaine", "Wall Street"]
+    },
+    {
+      "ticker": "LLY",
+      "name": "Eli Lilly and Company",
+      "sector": "Healthcare",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Eli Lilly", "Lilly", "Mounjaro", "Zepbound", "Indianapolis", "pharmaceutique", "médicament obésité"]
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Visa", "carte de crédit", "paiement", "San Francisco"]
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth Group Inc.",
+      "sector": "Healthcare",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["UnitedHealth", "United Health", "Optum", "assurance santé", "Minnesota"]
+    },
+    {
+      "ticker": "XOM",
+      "name": "Exxon Mobil Corporation",
+      "sector": "Energy",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Exxon", "ExxonMobil", "Mobil", "pétrole", "Irving Texas", "pétrolier américain"]
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard Inc.",
+      "sector": "Financials",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Mastercard", "Master Card", "carte de paiement", "Purchase New York"]
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale Corporation",
+      "sector": "Consumer Staples",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Costco", "entrepôt", "membership", "Kirkland", "Issaquah"]
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble Company",
+      "sector": "Consumer Staples",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Procter & Gamble", "P&G", "Tide", "Pampers", "Gillette", "Cincinnati", "produits ménagers"]
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "sector": "Healthcare",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Johnson & Johnson", "J&J", "Tylenol", "Band-Aid", "New Brunswick", "pharmaceutique"]
+    },
+    {
+      "ticker": "HD",
+      "name": "The Home Depot Inc.",
+      "sector": "Consumer Discretionary",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Home Depot", "bricolage", "Atlanta", "magasin rénovation"]
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corporation",
+      "sector": "Technology",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Oracle", "Larry Ellison", "base de données", "cloud enterprise", "Austin Texas"]
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc.",
+      "sector": "Consumer Staples",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Walmart", "Wal-Mart", "Sam Walton", "Bentonville", "supermarché américain", "grande distribution"]
+    },
+    {
+      "ticker": "BAC",
+      "name": "Bank of America Corporation",
+      "sector": "Financials",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Bank of America", "BofA", "Merrill Lynch", "Charlotte", "banque"]
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce Inc.",
+      "sector": "Technology",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Salesforce", "Marc Benioff", "CRM", "San Francisco", "Slack", "Tableau"]
+    },
+    {
+      "ticker": "ABBV",
+      "name": "AbbVie Inc.",
+      "sector": "Healthcare",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["AbbVie", "Humira", "Botox", "North Chicago", "pharmaceutique"]
+    },
+    {
+      "ticker": "MRK",
+      "name": "Merck & Co. Inc.",
+      "sector": "Healthcare",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Merck", "Keytruda", "Rahway", "pharmaceutique", "vaccin"]
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix Inc.",
+      "sector": "Communication Services",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Netflix", "streaming", "Reed Hastings", "Los Gatos", "série", "film streaming"]
+    },
+    {
+      "ticker": "KO",
+      "name": "The Coca-Cola Company",
+      "sector": "Consumer Staples",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Coca-Cola", "Coke", "Atlanta", "boisson gazeuse", "soda"]
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices Inc.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["AMD", "Ryzen", "Radeon", "Lisa Su", "Santa Clara", "processeur", "semi-conducteur"]
+    },
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo Inc.",
+      "sector": "Consumer Staples",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Pepsi", "PepsiCo", "Frito-Lay", "Gatorade", "Purchase New York", "boisson"]
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron Corporation",
+      "sector": "Energy",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Chevron", "pétrole", "San Ramon", "pétrolier"]
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific Inc.",
+      "sector": "Healthcare",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Thermo Fisher", "laboratoire", "Waltham", "équipement scientifique"]
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Adobe", "Photoshop", "Illustrator", "Creative Cloud", "PDF", "San Jose", "Acrobat", "Premiere"]
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc",
+      "sector": "Materials",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Linde", "gaz industriel", "hydrogène", "Woking"]
+    },
+    {
+      "ticker": "DIS",
+      "name": "The Walt Disney Company",
+      "sector": "Communication Services",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Disney", "Walt Disney", "Mickey Mouse", "Burbank", "Disney+", "Marvel", "Pixar", "Star Wars", "ESPN", "parc d'attractions"]
+    },
+    {
+      "ticker": "WFC",
+      "name": "Wells Fargo & Company",
+      "sector": "Financials",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Wells Fargo", "San Francisco", "banque"]
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems Inc.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Cisco", "réseau", "San Jose", "routeur", "switch", "WebEx"]
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture plc",
+      "sector": "Information Technology",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Accenture", "consulting", "Dublin", "conseil IT"]
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corporation",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Intel", "processeur", "Santa Clara", "Xeon", "Core", "Pat Gelsinger", "puce", "semi-conducteur"]
+    },
+    {
+      "ticker": "IBM",
+      "name": "International Business Machines Corporation",
+      "sector": "Technology",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["IBM", "Big Blue", "Armonk", "Watson", "Red Hat", "mainframe"]
+    },
+    {
+      "ticker": "NKE",
+      "name": "Nike Inc.",
+      "sector": "Consumer Discretionary",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Nike", "Just Do It", "Air Jordan", "Beaverton", "chaussures sport", "sportswear"]
+    },
+    {
+      "ticker": "QCOM",
+      "name": "Qualcomm Inc.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Qualcomm", "Snapdragon", "San Diego", "puce mobile", "5G"]
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments Inc.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Texas Instruments", "TI", "Dallas", "semi-conducteur", "calculatrice"]
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow Inc.",
+      "sector": "Technology",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["ServiceNow", "ITSM", "Santa Clara", "workflow", "cloud enterprise"]
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials Inc.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Applied Materials", "Santa Clara", "équipement semi-conducteur", "fabrication puce"]
+    },
+    {
+      "ticker": "INTU",
+      "name": "Intuit Inc.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "US",
+      "keywords": ["Intuit", "TurboTax", "QuickBooks", "Mountain View", "comptabilité", "Mailchimp", "Credit Karma"]
+    },
+    {
+      "ticker": "GS",
+      "name": "The Goldman Sachs Group Inc.",
+      "sector": "Financials",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Goldman Sachs", "Goldman", "Wall Street", "New York", "banque d'investissement", "David Solomon"]
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber Technologies Inc.",
+      "sector": "Technology",
+      "exchange": "NYSE",
+      "country": "US",
+      "keywords": ["Uber", "VTC", "Uber Eats", "San Francisco", "Dara Khosrowshahi", "covoiturage", "livraison"]
+    },
+    {
+      "ticker": "0700.HK",
+      "name": "Tencent Holdings Limited",
+      "sector": "Technology",
+      "exchange": "HKEX",
+      "country": "CN",
+      "keywords": ["Tencent", "WeChat", "Shenzhen", "jeux vidéo chinois", "Pony Ma", "QQ"]
+    },
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Limited",
+      "sector": "Consumer Discretionary",
+      "exchange": "NYSE",
+      "country": "CN",
+      "keywords": ["Alibaba", "Jack Ma", "AliExpress", "Taobao", "Hangzhou", "e-commerce chinois", "Alipay", "Ant Group"]
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding N.V.",
+      "sector": "Technology",
+      "exchange": "NASDAQ",
+      "country": "NL",
+      "keywords": ["ASML", "lithographie", "EUV", "Veldhoven", "semi-conducteur", "machine gravure"]
+    }
+  ]
+}
